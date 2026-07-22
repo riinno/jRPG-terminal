@@ -1,6 +1,11 @@
 # Code by Riinno, 2026
 
 # -----------------------------------------------------------------------------------
+# Importando libs
+
+import random
+
+# -----------------------------------------------------------------------------------
 # Super classe que abrange entidades do jogo
 # (Héroi, Inimigos)
 
@@ -59,13 +64,17 @@ class Entity():
 
   def attack(self, atk_type: int, target: Entity):
     damage = 0
+    dmg_rng = random.randint(-3, 15)
 
     if atk_type == 1:
-      damage = self.level * self.force
+      damage = (self.level * self.force) - dmg_rng
     elif atk_type == 2:
-      damage = (self.level * self.force) * 2
+      damage = ((self.level * self.force) * 2) - dmg_rng
 
-    target.health -= damage
-    print(f"{self.name} atacou {target.name} e causou {damage} de dano!\n")
+    if damage > 0:
+      target.health -= damage
+      print(f"{self.name} atacou {target.name} e causou {damage} de dano!\n")
+    else:
+      print(f"{self.name} tentou atacar {target.name} e errou! (0 de dano)\n")
 
 # -----------------------------------------------------------------------------------
