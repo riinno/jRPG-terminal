@@ -50,18 +50,42 @@ class GameController():
   def start_battle(self):
     """ Gere as batalhas de turno """
 
-    print("Iniciando batalha!")
+    print("Iniciando batalha!\n")
     self.select_enemy()
 
     if self.actual_enemy is not None:
       while self.hero.health > 0 and self.actual_enemy.health > 0:
-        print("\n-------- Detalhes dos Personagens --------")
+        print("-------- Detalhes dos Personagens --------")
         print(self.hero.return_entity_info())
+        print("") # pular uma linha
         print(self.actual_enemy.return_entity_info())
+        print("------------------------------------------\n")
 
+        # trava o jogo aqui
         input("Pressione Enter para atacar...")
-        choice = input("Escolha (1 - Ataque Normal, 2 - Ataque Especial)")
 
-        print(choice)
+        # escolher o tipo de ataque
+        choice = input("Escolha (1 - Ataque Normal, 2 - Ataque Especial): ")
+        choice = int(choice)
+
+        print("") # pular uma linha
+
+        if choice != 1 and choice != 2:
+          print("Escolha inválida. Tente novamente\n")
+        else:
+          # ataque do player
+          self.hero.attack(atk_type=choice, target=self.actual_enemy)
+
+          # ataque do inimigo (sempre 1 o tipo, ataque basico)
+          self.actual_enemy.attack(1, target=self.hero)
+
+      # Mensagem de encerramento de batalha
+      if self.hero.health == 0:
+        print(f"{self.hero.name} foi derrotado")
+      elif self.actual_enemy.health == 0:
+        print(f"{self.actual_enemy.name} foi derrotado")
+        print("Parabéns, você venceu!")
+
+      print(f"Batalha encerrada")
 
 # --------------------------------------------------------------------------
