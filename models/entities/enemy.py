@@ -25,7 +25,7 @@ class Enemy(Entity):
 
   # Outros métodos
   def return_entity_info(self):
-    return f"{super().return_entity_info()}" + f"Elemento: {self.element}\n"
+    return f"{super().return_entity_info()}" + f"Elemento: {self.element}"
 
 
 

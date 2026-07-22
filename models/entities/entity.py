@@ -1,6 +1,6 @@
 # Code by Riinno, 2026
 
-# ------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------
 # Super classe que abrange entidades do jogo
 # (Héroi, Inimigos)
 
@@ -39,11 +39,11 @@ class Entity():
   def health(self, value: int):
     if value <= 0:
       self.__health = 0
-      print(f"{self.name} morreu nesse ataque, pois a vida era 0 ou menor ({value})\n")
+      # print(f"{self.name} morreu nesse ataque, pois a vida era 0 ou menor ({value})")
       return
 
     self.__health = value
-    print(f"Passou valor {value}")
+    # print(f"Passou valor {value}")
 
 
 
@@ -68,4 +68,4 @@ class Entity():
     target.health -= damage
     print(f"{self.name} atacou {target.name} e causou {damage} de dano!\n")
 
-# ------------------------------------------------------------------------
+# -----------------------------------------------------------------------------------

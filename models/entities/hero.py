@@ -25,6 +25,6 @@ class Hero(Entity):
 
   # Outros métodos
   def return_entity_info(self):
-    return f"{super().return_entity_info()}" + f"Ataque especial: {self.special}\n"
+    return f"{super().return_entity_info()}" + f"Ataque especial: {self.special}"
 
 # ----------------------------------------------------------------------------------
