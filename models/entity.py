@@ -28,9 +28,9 @@ class Entity():
 
   # Outros métodos
   def return_entity_info(self):
-    info_string = f"{self.name}\n"
-    info_string = info_string + f"{self.health}\n"
-    info_string = info_string + f"{self.level}"
+    info_string = f"Nome: {self.name}\n"
+    info_string += f"Vida: {self.health}\n"
+    info_string += f"Nivel: {self.level}\n"
 
     return (info_string)
 
