@@ -1,12 +1,14 @@
 # Code by Riinno, 2026
 
-# --------------------------------------------------------------------------
+# ---------------------------------------------------------------------------------------
 # Importando libs
+
+import random
 
 from models.entities.hero import Hero
 from models.entities.enemy import Enemy
 
-# --------------------------------------------------------------------------
+# ---------------------------------------------------------------------------------------
 """ Classe que controla o fluxo do jogo"""
 
 class GameController():
@@ -43,7 +45,7 @@ class GameController():
 
   # Outros métodos
   def select_enemy(self):
-    selected_enemy = self.__enemy_table[1] # Editar isso para ser aleatorio de verdade
+    selected_enemy = self.__enemy_table[random.randint(0, len(self.__enemy_table) - 1)]
     self.__actual_enemy = selected_enemy
 
 
@@ -89,4 +91,4 @@ class GameController():
 
       print(f"Batalha encerrada")
 
-# --------------------------------------------------------------------------
+# ---------------------------------------------------------------------------------------
