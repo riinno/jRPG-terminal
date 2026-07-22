@@ -76,8 +76,9 @@ class GameController():
           # ataque do player
           self.hero.attack(atk_type=choice, target=self.actual_enemy)
 
-          # ataque do inimigo (sempre 1 o tipo, ataque basico)
-          self.actual_enemy.attack(1, target=self.hero)
+          if self.actual_enemy.health > 0:
+            # ataque do inimigo (sempre 1 o tipo, ataque basico)
+            self.actual_enemy.attack(1, target=self.hero)
 
       # Mensagem de encerramento de batalha
       if self.hero.health == 0:
