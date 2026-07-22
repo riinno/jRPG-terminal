@@ -7,10 +7,13 @@
 class Entity():
 
   # Atributos
-  def __init__(self, name: str, health: int, level: int):
+  def __init__(self, name: str, health: int, level: int, force: int):
     self.__name = name
     self.__health = health
     self.__level = level
+    self.__force = force
+
+
 
   # Métodos get
   @property
@@ -24,6 +27,11 @@ class Entity():
   @property
   def level(self):
     return self.__level
+
+  @property
+  def force(self):
+    return self.__force
+
 
 
   # Outros métodos
