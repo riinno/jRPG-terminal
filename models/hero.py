@@ -14,4 +14,9 @@ class Hero(Entity):
     super().__init__(name, health, level)
     self.__special
 
+  # Métodos get
+  @property
+  def special(self):
+    return self.__special
+
 # -------------------------------------------------
