@@ -32,6 +32,9 @@ class Enemy(Entity):
   # Métodos de classe
   @classmethod
   def create_enemy(cls, infos: str) -> Enemy:
+    """ Cria inimigo com base numa string
+        do tipo '<name>,<health>,<level>,<force>,<element>' """
+
     name, health, level, force, element = infos.split(",")
     new_enemy = Enemy(
       name=name,
