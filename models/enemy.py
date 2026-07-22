@@ -1,16 +1,16 @@
 # Code by Riinno, 2026
 
-# -------------------------------------------------
+# ---------------------------------------------------------------------
 # Importando libs
 
 from entity import Entity
 
-# -------------------------------------------------
+# ---------------------------------------------------------------------
 
 class Enemy(Entity):
 
   # Atributos
-  def __init__(self, name, health, level, element):
+  def __init__(self, name: str, health: int, level: int, element:str):
     super().__init__(name, health, level)
     self.__element = element
 
@@ -19,4 +19,4 @@ class Enemy(Entity):
   def element(self):
     return self.__element
 
-# -------------------------------------------------
+# ---------------------------------------------------------------------
