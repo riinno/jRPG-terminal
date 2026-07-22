@@ -12,7 +12,7 @@ class Hero(Entity):
   # Atributos
   def __init__(self, name, health, level, special):
     super().__init__(name, health, level)
-    self.__special
+    self.__special = special
 
   # Métodos get
   @property
