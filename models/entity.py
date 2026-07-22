@@ -7,22 +7,22 @@
 class Entity():
 
   # Atributos
-  def __init__(self, nome, vida, nivel):
-    self.__nome
-    self.__vida
-    self.__nivel
+  def __init__(self, name, health, level):
+    self.__name = name
+    self.__health = health
+    self.__level = level
 
   # Métodos get
   @property
-  def nome(self):
-    return self.__nome
+  def name(self):
+    return self.__name
 
   @property
-  def vida(self):
-    return self.__vida
+  def health(self):
+    return self.__health
 
   @property
-  def nivel(self):
-    return self.__nivel
+  def level(self):
+    return self.__level
 
 # -------------------------------------------
