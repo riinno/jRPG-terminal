@@ -1,29 +1,16 @@
 # Code by Riinno, 2026
 
-# ---------------------------------
+# ------------------------------------------------------------
 # Importando libs
 
-from models.enemy import Enemy
-from models.hero import Hero
+#from models.entities.enemy import Enemy
+#from models.entities.hero import Hero
+from models.controllers.game_controller import GameController
 
-# ---------------------------------
+# ------------------------------------------------------------
 # Loop central do jogo
 
-hero1 = Hero(
-  name="Gato Espinho", 
-  health=10,
-  level=0, 
-  special="Magia transcendente"
-)
+game_controller = GameController()
+game_controller.start_battle()
 
-enemy1 = Enemy(
-  name="Cata-livro",
-  health=2,
-  level=0,
-  element="Doce"
-)
-
-print(hero1.return_entity_info())
-print(enemy1.return_entity_info())
-
-# ---------------------------------
+# ------------------------------------------------------------
