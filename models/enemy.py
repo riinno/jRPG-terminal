@@ -1,0 +1,22 @@
+# Code by Riinno, 2026
+
+# -------------------------------------------------
+# Importando libs
+
+from entity import Entity
+
+# -------------------------------------------------
+
+class Enemy(Entity):
+
+  # Atributos
+  def __init__(self, name, health, level, element):
+    super().__init__(name, health, level)
+    self.__element = element
+
+  # Métodos get
+  @property
+  def element(self):
+    return self.__element
+
+# -------------------------------------------------
