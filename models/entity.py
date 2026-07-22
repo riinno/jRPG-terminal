@@ -27,10 +27,10 @@ class Entity():
 
 
   # Outros métodos
-  def show_entity_info(self):
-    info_string = self.name + "\n"
-    info_string = info_string + self.health + "\n"
-    info_string = info_string + self.level
+  def return_entity_info(self):
+    info_string = f"{self.name}\n"
+    info_string = info_string + f"{self.health}\n"
+    info_string = info_string + f"{self.level}"
 
     return (info_string)
 
