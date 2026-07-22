@@ -13,8 +13,8 @@
   &nbsp;&nbsp;&nbsp;&nbsp;início da batalha, a partir da Tabela de Inimigo dentro do 'GameController'.
 
 ### - Ataques:
-  &nbsp;&nbsp;&nbsp;&nbsp;Ambas as entidades compartilham do Ataque Básico, dado pela expressão `(level * force) - dmg_rng`. No entanto,<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;apenas o herói possui um Ataque Especial, dado pela expressao `((level * force) * 2) - dmg_rng`.
+  &nbsp;&nbsp;&nbsp;&nbsp;Ambas as entidades compartilham do Ataque Básico, dado pela expressão `(level * force) - dmg_rng`.<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;No entanto, apenas o herói possui um Ataque Especial, dado pela expressao `((level * force) * 2) - dmg_rng`.
 
 ### - Dano Aleatório:
   &nbsp;&nbsp;&nbsp;&nbsp;Além do cálculo matemático padrão, existe a variável chamada `dmg_rng`. Resumindo, ela recebe um número aleatório, e<br>
