@@ -3,21 +3,25 @@
 # ----------------------------------------------------------------------------------
 # Importando libs
 
-from models.entity import Entity
+from models.entities.entity import Entity
 
 # ----------------------------------------------------------------------------------
 
 class Hero(Entity):
 
   # Atributos
-  def __init__(self, name: str, health: int, level: int, special: str):
-    super().__init__(name, health, level)
+  def __init__(self, name: str, health: int, level: int, force: int, special: str):
+    super().__init__(name, health, level, force)
     self.__special = special
+
+
 
   # Métodos get
   @property
   def special(self):
     return self.__special
+
+
 
   # Outros métodos
   def return_entity_info(self):

@@ -1,20 +1,20 @@
 # Code by Riinno, 2026
 
-# ------------------------------------------------
+# --------------------------------------------------------------------------
 # Importando libs
 
 from models.entities.hero import Hero
 from models.entities.enemy import Enemy
 
-# ------------------------------------------------
+# --------------------------------------------------------------------------
 """ Classe que controla o fluxo do jogo"""
 
 class GameController():
 
   __enemy_table = [
-    Enemy.create_enemy("Cata-livro,2,4,Doce"),
-    Enemy.create_enemy("Tilápia,40,10,Água"),
-    Enemy.create_enemy("Vampiro Carpinteiro,60,7,Sangue")
+    Enemy.create_enemy("Cata-livro,2,4,2,Doce"),
+    Enemy.create_enemy("Tilápia,40,10,1,Água"),
+    Enemy.create_enemy("Vampiro Carpinteiro,60,7,5,Sangue")
   ]
 
   # Atributos
@@ -22,10 +22,12 @@ class GameController():
     self.__hero = Hero(
       name="CAT, o Gato Espinho",
       health=80,
-      level=0,
+      level=1,
+      force=13,
       special="Magia transcendente"
     )
     self.__actual_enemy = None
+
 
 
   # Métodos Get
@@ -36,6 +38,7 @@ class GameController():
   @property
   def actual_enemy(self):
       return self.__actual_enemy
+
 
 
   # Outros métodos
@@ -61,4 +64,4 @@ class GameController():
 
         print(choice)
 
-# ------------------------------------------------
+# --------------------------------------------------------------------------
