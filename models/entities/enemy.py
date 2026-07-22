@@ -1,11 +1,11 @@
 # Code by Riinno, 2026
 
-# ---------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 # Importando libs
 
-from models.entity import Entity
+from models.entities.entity import Entity
 
-# ---------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 
 class Enemy(Entity):
 
@@ -14,13 +14,24 @@ class Enemy(Entity):
     super().__init__(name, health, level)
     self.__element = element
 
+
   # Métodos get
   @property
   def element(self):
     return self.__element
 
+
   # Outros métodos
   def return_entity_info(self):
     return f"{super().return_entity_info()}" + f"Elemento: {self.element}\n"
 
-# ---------------------------------------------------------------------------
+
+  # Métodos de classe
+  @classmethod
+  def create_enemy(cls, infos: str) -> Enemy:
+    name, health, level, element = infos.split(",")
+    new_enemy = Enemy(name=name, health=int(health), level=int(level), element=element)
+
+    return new_enemy
+
+# -----------------------------------------------------------------------------
